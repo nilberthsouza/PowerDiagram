@@ -54,3 +54,7 @@ npm run examples     # exporta os exemplos para out/
 ```
 
 Documentação em [`docs/`](docs), começando por [Architecture.md](docs/Architecture.md).
+
+## Licença
+
+[MIT](LICENSE).
