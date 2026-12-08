@@ -1,0 +1,184 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "schematic",
+  "meta": {
+    "title": "Subestação 138/13,8 kV — Unifilar",
+    "drawingNumber": "PD-001",
+    "revision": "A",
+    "sheet": "1/1"
+  },
+  "interpretation": {
+    "request": "Unifilar com entrada de linha, seccionadoras, disjuntores, TC, TP, barramento, alimentador e transformador 138/13,8 kV.",
+    "explicit": [
+      "equipamentos listados",
+      "tensões 138/13,8 kV"
+    ],
+    "inferred": [
+      "identificações operacionais"
+    ],
+    "unknown": [
+      "correntes nominais",
+      "potência do transformador"
+    ]
+  },
+  "settings": {
+    "preset": "iec-technical",
+    "page": "A4",
+    "orientation": "portrait"
+  },
+  "ir": {
+    "drawingType": "single-line",
+    "networks": [
+      {
+        "id": "at",
+        "voltageLevel": "138 kV"
+      },
+      {
+        "id": "mt",
+        "voltageLevel": "13,8 kV"
+      }
+    ],
+    "equipment": [
+      {
+        "id": "lt",
+        "type": "line-entry",
+        "tag": "LT-01"
+      },
+      {
+        "id": "pr",
+        "type": "surge-arrester",
+        "tag": "PR-1"
+      },
+      {
+        "id": "s1",
+        "type": "disconnector",
+        "tag": "89-1"
+      },
+      {
+        "id": "dj1",
+        "type": "breaker",
+        "tag": "52-1"
+      },
+      {
+        "id": "tc1",
+        "type": "ct",
+        "tag": "TC-1"
+      },
+      {
+        "id": "s2",
+        "type": "disconnector",
+        "tag": "89-2"
+      },
+      {
+        "id": "b1",
+        "type": "busbar",
+        "tag": "BARRA 138 kV",
+        "network": "at"
+      },
+      {
+        "id": "tp1",
+        "type": "vt",
+        "tag": "TP-1"
+      },
+      {
+        "id": "s3",
+        "type": "disconnector",
+        "tag": "89-3"
+      },
+      {
+        "id": "dj2",
+        "type": "breaker",
+        "tag": "52-2"
+      },
+      {
+        "id": "tr",
+        "type": "transformer",
+        "tag": "TR-1",
+        "ratings": [
+          "138/13,8 kV"
+        ]
+      },
+      {
+        "id": "dj3",
+        "type": "breaker",
+        "tag": "52-3"
+      },
+      {
+        "id": "b2",
+        "type": "busbar",
+        "tag": "BARRA 13,8 kV",
+        "network": "mt"
+      },
+      {
+        "id": "dj4",
+        "type": "breaker",
+        "tag": "52-4"
+      },
+      {
+        "id": "al",
+        "type": "feeder",
+        "tag": "AL-01"
+      }
+    ],
+    "connections": [
+      {
+        "from": "lt.1",
+        "to": "s1.1"
+      },
+      {
+        "from": "lt.1",
+        "to": "pr.1"
+      },
+      {
+        "from": "s1.2",
+        "to": "dj1.1"
+      },
+      {
+        "from": "dj1.2",
+        "to": "tc1.1"
+      },
+      {
+        "from": "tc1.2",
+        "to": "s2.1"
+      },
+      {
+        "from": "s2.2",
+        "to": "b1"
+      },
+      {
+        "from": "b1",
+        "to": "tp1.1"
+      },
+      {
+        "from": "b1",
+        "to": "s3.1"
+      },
+      {
+        "from": "s3.2",
+        "to": "dj2.1"
+      },
+      {
+        "from": "dj2.2",
+        "to": "tr.1"
+      },
+      {
+        "from": "tr.2",
+        "to": "dj3.1"
+      },
+      {
+        "from": "dj3.2",
+        "to": "b2"
+      },
+      {
+        "from": "b2",
+        "to": "dj4.1"
+      },
+      {
+        "from": "dj4.2",
+        "to": "al.1"
+      }
+    ]
+  },
+  "layout": {}
+}

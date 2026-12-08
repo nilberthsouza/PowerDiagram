@@ -1,0 +1,47 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "illustration",
+  "meta": {},
+  "settings": {
+    "preset": "linkedin"
+  },
+  "ir": {
+    "width": 580,
+    "title": "Como uma falta é eliminada",
+    "subtitle": "Da corrente no TC à abertura do disjuntor",
+    "body": [
+      {
+        "type": "panel",
+        "children": [
+          {
+            "type": "steps",
+            "steps": [
+              {
+                "title": "O TC mede",
+                "text": "A corrente primária é reproduzida em escala no secundário."
+              },
+              {
+                "title": "O relé decide",
+                "text": "As funções 50 e 51 comparam a corrente com os ajustes."
+              },
+              {
+                "title": "O trip é energizado",
+                "text": "O contato do relé alimenta a bobina de abertura."
+              },
+              {
+                "title": "O disjuntor interrompe",
+                "text": "O contato auxiliar confirma a nova posição."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Proteção é uma cadeia: se um elo falha, entra em ação a retaguarda."
+      }
+    ]
+  },
+  "layout": {}
+}

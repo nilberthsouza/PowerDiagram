@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PowerDiagram</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<header id="toolbar">
+  <strong>PowerDiagram</strong>
+  <select id="new" aria-label="Novo projeto">
+    <option value="">Novo…</option>
+    <option value="schematic">Diagrama elétrico</option>
+    <option value="functional">Diagrama funcional</option>
+    <option value="chart">Gráfico</option>
+    <option value="illustration">Ilustração / infográfico</option>
+  </select>
+  <button id="open">Abrir</button>
+  <button id="save" title="Ctrl+S">Salvar</button>
+  <button id="duplicate" title="Baixa uma cópia do projeto">Duplicar</button>
+  <span class="sep"></span>
+  <button id="undo" title="Ctrl+Z">↶ Desfazer</button>
+  <button id="redo" title="Ctrl+Y">↷ Refazer</button>
+  <span class="sep"></span>
+  <button id="validate">Validar</button>
+  <button id="organize" title="Descarta ajustes manuais de posição">Organizar</button>
+  <button id="connect" aria-pressed="false" title="Clique em dois terminais ou blocos">Ligar</button>
+  <label><input type="checkbox" id="grid" checked> Grid</label>
+  <label><input type="checkbox" id="snap" checked> Snap</label>
+  <button id="fit">Ajustar</button>
+  <span class="sep"></span>
+  <label>Preset <select id="preset"></select></label>
+  <button id="settings">Configurações</button>
+  <span class="sep"></span>
+  <button id="svg">SVG</button>
+  <button id="png">PNG</button>
+  <select id="dpi" aria-label="Resolução do PNG"><option>150</option><option selected>300</option><option>600</option></select>
+  <button id="pdf">PDF</button>
+  <input type="file" id="file" accept=".json,application/json" hidden>
+</header>
+<aside id="library">
+  <input type="search" id="search" placeholder="Buscar" aria-label="Buscar na biblioteca">
+  <div id="palette"></div>
+</aside>
+<main id="viewport" tabindex="0" aria-label="Área de desenho">
+  <div id="stage">
+    <div id="drawing"></div>
+    <svg id="overlay"></svg>
+  </div>
+</main>
+<aside id="inspector">
+  <nav>
+    <button data-tab="element" class="active">Elemento</button>
+    <button data-tab="project">Projeto</button>
+    <button data-tab="json">JSON</button>
+  </nav>
+  <div id="panel"></div>
+</aside>
+<footer id="diagnostics" aria-live="polite"></footer>
+<script>window.POWERDIAGRAM_SERVER = /*__SERVER__*/null;</script>
+<script>/*__SCRIPT__*/</script>
+</body>
+</html>

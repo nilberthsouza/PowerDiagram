@@ -1,0 +1,154 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "illustration",
+  "meta": {},
+  "settings": {
+    "preset": "infographic"
+  },
+  "ir": {
+    "title": "Proteção de distância: MHO × Quadrilateral",
+    "subtitle": "Duas formas de delimitar, no plano R-X, as impedâncias que provocam atuação.",
+    "body": [
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "panel",
+            "id": "mho",
+            "title": "Característica MHO",
+            "children": [
+              {
+                "type": "chart",
+                "chart": {
+                  "type": "cartesian",
+                  "equalAspect": true,
+                  "legend": false,
+                  "x": {
+                    "label": "R",
+                    "unit": "Ω",
+                    "min": -6,
+                    "max": 8
+                  },
+                  "y": {
+                    "label": "X",
+                    "unit": "Ω",
+                    "min": -3,
+                    "max": 10
+                  },
+                  "series": [
+                    {
+                      "xExpr": "cx+r*cos(t)",
+                      "yExpr": "cy+r*sin(t)",
+                      "params": {
+                        "cx": 1.04,
+                        "cy": 3.86,
+                        "r": 4
+                      },
+                      "domain": [
+                        0,
+                        6.2832
+                      ]
+                    }
+                  ],
+                  "vectors": [
+                    {
+                      "label": "Z linha",
+                      "to": [
+                        2.08,
+                        7.72
+                      ]
+                    }
+                  ]
+                },
+                "height": 320
+              },
+              {
+                "type": "bullets",
+                "items": [
+                  "Círculo que passa pela origem do plano R-X.",
+                  "Direcional por construção.",
+                  "Alcance resistivo atrelado ao alcance reativo."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "id": "quad",
+            "title": "Característica quadrilateral",
+            "accent": 1,
+            "children": [
+              {
+                "type": "chart",
+                "chart": {
+                  "type": "cartesian",
+                  "equalAspect": true,
+                  "legend": false,
+                  "x": {
+                    "label": "R",
+                    "unit": "Ω",
+                    "min": -6,
+                    "max": 8
+                  },
+                  "y": {
+                    "label": "X",
+                    "unit": "Ω",
+                    "min": -3,
+                    "max": 10
+                  },
+                  "regions": [
+                    {
+                      "points": [
+                        [
+                          -1.5,
+                          -0.8
+                        ],
+                        [
+                          5,
+                          -0.8
+                        ],
+                        [
+                          6.8,
+                          7
+                        ],
+                        [
+                          0.3,
+                          7
+                        ]
+                      ]
+                    }
+                  ],
+                  "vectors": [
+                    {
+                      "label": "Z linha",
+                      "to": [
+                        1.89,
+                        7
+                      ]
+                    }
+                  ]
+                },
+                "height": 320
+              },
+              {
+                "type": "bullets",
+                "items": [
+                  "Polígono com lados ajustáveis.",
+                  "Alcances resistivo e reativo independentes.",
+                  "Costuma precisar de elemento direcional associado."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Maior cobertura resistiva favorece faltas à terra com resistência de arco; o ajuste deve considerar a carga máxima."
+      }
+    ],
+    "footer": "Figura conceitual: os valores de impedância são ilustrativos."
+  },
+  "layout": {}
+}

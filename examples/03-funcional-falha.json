@@ -1,0 +1,77 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "functional",
+  "meta": {
+    "title": "Sequência de eliminação de falta"
+  },
+  "settings": {
+    "preset": "presentation"
+  },
+  "ir": {
+    "groups": [
+      {
+        "id": "ied",
+        "label": "IED de proteção"
+      }
+    ],
+    "blocks": [
+      {
+        "id": "falta",
+        "type": "start",
+        "label": "Falta no alimentador"
+      },
+      {
+        "id": "med",
+        "label": "Medição de corrente",
+        "group": "ied"
+      },
+      {
+        "id": "p51",
+        "label": "Atuação 50/51",
+        "group": "ied"
+      },
+      {
+        "id": "trip",
+        "label": "Comando de abertura"
+      },
+      {
+        "id": "dj",
+        "label": "Disjuntor 52 abre"
+      },
+      {
+        "id": "conf",
+        "type": "end",
+        "label": "Confirmação 52b"
+      }
+    ],
+    "signals": [
+      {
+        "from": "falta",
+        "to": "med",
+        "type": "analog",
+        "label": "I"
+      },
+      {
+        "from": "med",
+        "to": "p51",
+        "type": "data"
+      },
+      {
+        "from": "p51",
+        "to": "trip",
+        "label": "TRIP"
+      },
+      {
+        "from": "trip",
+        "to": "dj"
+      },
+      {
+        "from": "dj",
+        "to": "conf",
+        "label": "52b"
+      }
+    ]
+  },
+  "layout": {}
+}

@@ -1,0 +1,57 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "chart",
+  "meta": {
+    "title": "Coordenação de sobrecorrente",
+    "caption": "Ajustes ilustrativos; curvas IEC 60255-151."
+  },
+  "settings": {
+    "preset": "academic"
+  },
+  "ir": {
+    "title": "Curvas tempo × corrente",
+    "height": 520,
+    "x": {
+      "label": "Corrente",
+      "unit": "A",
+      "scale": "log",
+      "min": 100,
+      "max": 10000
+    },
+    "y": {
+      "label": "Tempo",
+      "unit": "s",
+      "scale": "log",
+      "min": 0.01,
+      "max": 100
+    },
+    "series": [
+      {
+        "label": "Jusante: VI, 200 A, TMS 0,1",
+        "curve": {
+          "standard": "IEC",
+          "type": "VI",
+          "pickup": 200,
+          "tms": 0.1
+        }
+      },
+      {
+        "label": "Montante: SI, 400 A, TMS 0,3",
+        "curve": {
+          "standard": "IEC",
+          "type": "SI",
+          "pickup": 400,
+          "tms": 0.3
+        }
+      }
+    ],
+    "lines": [
+      {
+        "x": 3000,
+        "label": "Icc = 3 kA"
+      }
+    ]
+  },
+  "layout": {}
+}

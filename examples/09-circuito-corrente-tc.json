@@ -1,0 +1,227 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "schematic",
+  "meta": {
+    "title": "Circuito de corrente — TCs em estrela"
+  },
+  "settings": {
+    "preset": "minimal",
+    "mono": false
+  },
+  "ir": {
+    "drawingType": "three-line",
+    "equipment": [
+      {
+        "id": "srcA",
+        "type": "line-entry",
+        "tag": "Fase A",
+        "grid": [
+          0,
+          0
+        ],
+        "phase": "A"
+      },
+      {
+        "id": "tcA",
+        "type": "ct",
+        "tag": "TC",
+        "grid": [
+          0,
+          1.4
+        ],
+        "phase": "A"
+      },
+      {
+        "id": "loadA",
+        "type": "feeder",
+        "grid": [
+          0,
+          5
+        ],
+        "phase": "A"
+      },
+      {
+        "id": "srcB",
+        "type": "line-entry",
+        "tag": "Fase B",
+        "grid": [
+          1.6,
+          0
+        ],
+        "phase": "B"
+      },
+      {
+        "id": "tcB",
+        "type": "ct",
+        "tag": "TC",
+        "grid": [
+          1.6,
+          2.2
+        ],
+        "phase": "B"
+      },
+      {
+        "id": "loadB",
+        "type": "feeder",
+        "grid": [
+          1.6,
+          5
+        ],
+        "phase": "B"
+      },
+      {
+        "id": "srcC",
+        "type": "line-entry",
+        "tag": "Fase C",
+        "grid": [
+          3.2,
+          0
+        ],
+        "phase": "C"
+      },
+      {
+        "id": "tcC",
+        "type": "ct",
+        "tag": "TC",
+        "grid": [
+          3.2,
+          3
+        ],
+        "phase": "C"
+      },
+      {
+        "id": "loadC",
+        "type": "feeder",
+        "grid": [
+          3.2,
+          5
+        ],
+        "phase": "C"
+      },
+      {
+        "id": "ra",
+        "type": "relay",
+        "tag": "IA",
+        "grid": [
+          7,
+          1.4
+        ]
+      },
+      {
+        "id": "rb",
+        "type": "relay",
+        "tag": "IB",
+        "grid": [
+          7,
+          2.2
+        ]
+      },
+      {
+        "id": "rc",
+        "type": "relay",
+        "tag": "IC",
+        "grid": [
+          7,
+          3
+        ]
+      },
+      {
+        "id": "gnd",
+        "type": "ground",
+        "grid": [
+          6,
+          4.6
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "from": "srcA.1",
+        "to": "tcA.1",
+        "phase": "A"
+      },
+      {
+        "from": "tcA.2",
+        "to": "loadA.1",
+        "phase": "A"
+      },
+      {
+        "from": "srcB.1",
+        "to": "tcB.1",
+        "phase": "B"
+      },
+      {
+        "from": "tcB.2",
+        "to": "loadB.1",
+        "phase": "B"
+      },
+      {
+        "from": "srcC.1",
+        "to": "tcC.1",
+        "phase": "C"
+      },
+      {
+        "from": "tcC.2",
+        "to": "loadC.1",
+        "phase": "C"
+      },
+      {
+        "from": "tcA.S1",
+        "to": "ra.L",
+        "kind": "wire",
+        "phase": "A"
+      },
+      {
+        "from": "tcB.S1",
+        "to": "rb.L",
+        "kind": "wire",
+        "phase": "B"
+      },
+      {
+        "from": "tcC.S1",
+        "to": "rc.L",
+        "kind": "wire",
+        "phase": "C"
+      },
+      {
+        "from": "tcA.S2",
+        "to": "tcB.S2",
+        "kind": "wire",
+        "label": "N",
+        "phase": "N"
+      },
+      {
+        "from": "tcB.S2",
+        "to": "tcC.S2",
+        "kind": "wire",
+        "phase": "N"
+      },
+      {
+        "from": "tcC.S2",
+        "to": "gnd.1",
+        "kind": "wire",
+        "phase": "N"
+      },
+      {
+        "from": "ra.R",
+        "to": "rb.R",
+        "kind": "wire",
+        "phase": "N"
+      },
+      {
+        "from": "rb.R",
+        "to": "rc.R",
+        "kind": "wire",
+        "phase": "N"
+      },
+      {
+        "from": "rc.R",
+        "to": "gnd.1",
+        "kind": "wire",
+        "phase": "N"
+      }
+    ]
+  },
+  "layout": {}
+}

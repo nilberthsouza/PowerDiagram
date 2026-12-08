@@ -1,0 +1,175 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "schematic",
+  "meta": {
+    "title": "Proteção de sobrecorrente 50/51",
+    "caption": "Circuito de corrente e circuito de trip em corrente contínua."
+  },
+  "settings": {
+    "preset": "educational"
+  },
+  "ir": {
+    "drawingType": "protection",
+    "equipment": [
+      {
+        "id": "fonte",
+        "type": "line-entry",
+        "tag": "Fonte",
+        "grid": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "dj",
+        "type": "breaker",
+        "tag": "52",
+        "grid": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": "tc",
+        "type": "ct",
+        "tag": "TC",
+        "grid": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "carga",
+        "type": "feeder",
+        "tag": "Carga",
+        "grid": [
+          0,
+          3
+        ]
+      },
+      {
+        "id": "rele",
+        "type": "relay",
+        "tag": "RL-1",
+        "functions": [
+          "50",
+          "51"
+        ],
+        "grid": [
+          2,
+          2
+        ]
+      },
+      {
+        "id": "cc+",
+        "type": "busbar",
+        "tag": "+VCC",
+        "grid": [
+          5,
+          0
+        ]
+      },
+      {
+        "id": "ct",
+        "type": "contact-no",
+        "tag": "TRIP RL-1",
+        "grid": [
+          5,
+          1
+        ]
+      },
+      {
+        "id": "aux",
+        "type": "contact-no",
+        "tag": "52a",
+        "grid": [
+          5,
+          2
+        ]
+      },
+      {
+        "id": "bt",
+        "type": "coil",
+        "tag": "52TC",
+        "grid": [
+          5,
+          3
+        ]
+      },
+      {
+        "id": "cc-",
+        "type": "busbar",
+        "tag": "-VCC",
+        "grid": [
+          5,
+          4
+        ]
+      },
+      {
+        "id": "terra",
+        "type": "ground",
+        "grid": [
+          1,
+          3
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "from": "fonte.1",
+        "to": "dj.1"
+      },
+      {
+        "from": "dj.2",
+        "to": "tc.1"
+      },
+      {
+        "from": "tc.2",
+        "to": "carga.1"
+      },
+      {
+        "from": "tc.S1",
+        "to": "rele.A",
+        "kind": "wire",
+        "label": "S1"
+      },
+      {
+        "from": "tc.S2",
+        "to": "rele.B",
+        "kind": "wire",
+        "label": "S2"
+      },
+      {
+        "from": "tc.S2",
+        "to": "terra.1",
+        "kind": "wire"
+      },
+      {
+        "from": "cc+",
+        "to": "ct.1",
+        "kind": "wire",
+        "label": "101"
+      },
+      {
+        "from": "ct.2",
+        "to": "aux.1",
+        "kind": "wire",
+        "label": "103"
+      },
+      {
+        "from": "aux.2",
+        "to": "bt.1",
+        "kind": "wire",
+        "label": "105"
+      },
+      {
+        "from": "bt.2",
+        "to": "cc-",
+        "kind": "wire",
+        "label": "102"
+      }
+    ]
+  },
+  "layout": {}
+}

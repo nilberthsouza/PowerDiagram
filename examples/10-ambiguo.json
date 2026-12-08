@@ -1,0 +1,39 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "schematic",
+  "meta": {
+    "title": "Pedido incompleto"
+  },
+  "interpretation": {
+    "request": "Desenhe a subestação do cliente com o transformador.",
+    "explicit": [
+      "existe um transformador"
+    ],
+    "unknown": [
+      "tensões",
+      "arranjo de barras",
+      "equipamentos de manobra"
+    ],
+    "needsConfirmation": [
+      {
+        "question": "Qual o arranjo de barramento e os níveis de tensão da subestação?",
+        "blocking": true
+      }
+    ]
+  },
+  "settings": {
+    "preset": "minimal"
+  },
+  "ir": {
+    "equipment": [
+      {
+        "id": "tr",
+        "type": "transformer",
+        "tag": "TR-1"
+      }
+    ],
+    "connections": []
+  },
+  "layout": {}
+}

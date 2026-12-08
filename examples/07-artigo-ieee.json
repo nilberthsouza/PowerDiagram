@@ -1,0 +1,51 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "chart",
+  "meta": {
+    "caption": "Fig. 1. Corrente de falta com componente contínua amortecida."
+  },
+  "settings": {
+    "preset": "ieee-paper"
+  },
+  "ir": {
+    "width": 440,
+    "height": 300,
+    "x": {
+      "label": "Tempo",
+      "unit": "ms",
+      "min": 0,
+      "max": 100
+    },
+    "y": {
+      "label": "Corrente",
+      "unit": "pu"
+    },
+    "series": [
+      {
+        "label": "i(t)",
+        "expr": "sin(2*pi*60*x/1000 - pi/2) + exp(-x/T)",
+        "params": {
+          "T": 30
+        },
+        "domain": [
+          0,
+          100
+        ],
+        "samples": 600
+      },
+      {
+        "label": "componente CC",
+        "expr": "exp(-x/T)",
+        "params": {
+          "T": 30
+        },
+        "domain": [
+          0,
+          100
+        ]
+      }
+    ]
+  },
+  "layout": {}
+}

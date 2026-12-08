@@ -1,0 +1,37 @@
+{
+  "format": "powerdiagram",
+  "version": 1,
+  "kind": "chart",
+  "meta": {
+    "title": "Sistema trifásico equilibrado"
+  },
+  "settings": {
+    "preset": "educational",
+    "widthMm": 145
+  },
+  "ir": {
+    "type": "phasor",
+    "title": "Tensões de fase — sequência ABC",
+    "phasors": [
+      {
+        "label": "Va",
+        "magnitude": 1,
+        "angle": 0,
+        "unit": "pu"
+      },
+      {
+        "label": "Vb",
+        "magnitude": 1,
+        "angle": -120,
+        "unit": "pu"
+      },
+      {
+        "label": "Vc",
+        "magnitude": 1,
+        "angle": 120,
+        "unit": "pu"
+      }
+    ]
+  },
+  "layout": {}
+}

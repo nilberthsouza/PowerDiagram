@@ -1,0 +1,27 @@
+{
+  "name": "powerdiagram",
+  "version": "0.1.0",
+  "description": "Plataforma de ilustração técnica assistida por IA, focada em Sistemas Elétricos de Potência",
+  "type": "module",
+  "bin": {
+    "powerdiagram": "src/cli/main.ts"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "node scripts/build.mjs",
+    "examples": "node scripts/render-examples.mjs",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}
